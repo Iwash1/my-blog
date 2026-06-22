@@ -147,6 +147,7 @@ nav a.current {
 }
 
 .highlight {
+  color: var(--text-color);
   background-color: #fff3bf;
   padding: 2px 4px;
 }
