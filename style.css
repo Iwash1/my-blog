@@ -146,6 +146,11 @@ nav a.current {
   color: #222;
 }
 
+.highlight {
+  background-color: #fff3bf;
+  padding: 2px 4px;
+}
+
 @media (max-width: 600px) {
   header {
     padding: 30px 15px;
