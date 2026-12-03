@@ -5,7 +5,9 @@
 Webフロントエンド開発の基礎を学びながら、HTML・CSS・JavaScriptで制作した学習ブログです。
 このリポジトリには、Next.jsへ移行する前のHTML版をまとめています。
 
-[移行後のNext.js版のリポジトリ](https://github.com/Iwash1/my-blog-next)
+[Next.jsへ移行した直後のリポジトリ](https://github.com/Iwash1/my-blog-next)
+
+[現在制作中のNext.js版のリポジトリ](https://github.com/Iwash1/my-blog-freedom)
 
 ## 使用技術
 
